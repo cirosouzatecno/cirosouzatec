@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a104c">
+  <title>Política de Privacidade do ScanLan</title>
+  <link rel="canonical" href="https://cirosouzatec.site/scanlan/privacidade/">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .privacy { max-width: 850px; padding-block: clamp(36px, 8vw, 88px); }
+    .privacy article { padding: clamp(20px, 5vw, 52px); background: var(--surface2); border: 1px solid var(--line); border-radius: 22px; }
+    .privacy h1 { font-size: clamp(1.9rem, 5.5vw, 3rem); line-height: 1.13; letter-spacing: -.03em; margin: 0 0 16px; }
+    .privacy h2 { font-size: 1.35rem; line-height: 1.3; margin: 32px 0 10px; }
+    .privacy p { margin: 0 0 12px; color: var(--muted); overflow-wrap: anywhere; }
+    .privacy a { color: var(--accent); text-decoration: underline; }
+    .privacy code { color: var(--text); background: var(--surface); padding-inline: .2em; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/" aria-label="cirosouzatec, página inicial"><span class="mark" aria-hidden="true"><i></i><b></b></span><span>cirosouza<span class="accent">t</span><small>SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
+    </div>
+  </header>
+  <main class="wrap privacy">
+    <article aria-labelledby="privacy-title">
+      <h1 id="privacy-title">Política de Privacidade do ScanLan</h1>
+      <p>Em vigor desde <time datetime="2026-12-29">29 de dezembro de 2026</time>.</p>
+      <section>
+        <h2>Aplicativo e publicador</h2>
+        <p>Esta política descreve como o ScanLan para Windows, publicado por cirosouzatec, trata informações ao descobrir e monitorar dispositivos na rede local.</p>
+      </section>
+      <section>
+        <h2>Informações usadas pelo ScanLan</h2>
+        <p>O ScanLan pode acessar endereços IP, endereços MAC, nomes de host e fabricantes inferidos a partir do prefixo do MAC. A identificação do fabricante usa uma tabela incluída no aplicativo. Você pode cadastrar apelidos, atribuir categorias e marcar dispositivos como confiáveis.</p>
+        <p>Essas informações servem para inventariar dispositivos, diagnosticar a conectividade, acompanhar a rede e exibir notificações do Windows sobre dispositivos desconhecidos. O painel também pode mostrar o nome da rede Wi-Fi (SSID), o IP local, o gateway, os servidores DNS e a velocidade do adaptador, quando disponíveis no Windows.</p>
+      </section>
+      <section>
+        <h2>Tráfego de rede e compartilhamento</h2>
+        <p>A descoberta pode consultar o resolvedor DNS configurado no Windows para identificar nomes de host. Os testes de conectividade enviam solicitações de ping aos destinos testados. Ao verificar o acesso à internet, o painel usa os endereços públicos 8.8.8.8 (Google) e 1.1.1.1 (Cloudflare). O teste de portas tenta conexões TCP com o endereço de destino. O Wake-on-LAN envia à rede local um pacote de difusão que contém o endereço MAC do dispositivo que você deseja acordar.</p>
+        <p>O inventário, os apelidos, as categorias e as marcações de confiança não são enviados pelo ScanLan para um servidor de cirosouzatec na versão atual. O ScanLan não implementa telemetria própria nessa versão. Os resolvedores DNS, os destinos dos testes e a infraestrutura de rede podem receber informações necessárias a essas operações, como a consulta DNS ou o endereço IP de origem. O tratamento desse tráfego pelos operadores desses serviços depende das políticas deles.</p>
+      </section>
+      <section>
+        <h2>Armazenamento, retenção e proteção</h2>
+        <p>O cadastro de dispositivos conhecidos é gravado como um arquivo JSON na área de dados locais da sua conta do Windows. Ele pode conter o endereço MAC, o último endereço IP conhecido, o nome de host, o fabricante, o apelido, a categoria e a marcação de confiança. O aplicativo mantém o cadastro enquanto o arquivo existir e não aplica um prazo automático de exclusão.</p>
+        <p>O acesso ao arquivo segue as permissões locais do Windows. O ScanLan grava o JSON sem criptografia própria. A proteção do arquivo também depende das configurações da sua conta e do seu dispositivo.</p>
+      </section>
+      <section>
+        <h2>Como consultar ou excluir os dados</h2>
+        <p>Para consultar o inventário, abra a seção Dispositivos no ScanLan. Para consultar o cadastro salvo, abra o arquivo <code>devices.json</code> em um editor de texto.</p>
+        <p>Para apagar todo o cadastro, encerre o ScanLan, inclusive pelo ícone na área de notificação se ele continuar aberto. No Explorador de Arquivos, digite <code>%LOCALAPPDATA%</code> na barra de endereços. Abra a pasta ScanLan e exclua <code>devices.json</code>. Se você instalou o aplicativo pela Microsoft Store e o arquivo não estiver nessa pasta, abra <code>%LOCALAPPDATA%\Packages</code>, localize a pasta cujo nome começa com <code>CiroSouza.ScanLan_</code> e procure por <code>devices.json</code> dentro de <code>LocalCache</code>. Se quiser remover também a cópia enviada à Lixeira, exclua-a de lá.</p>
+        <p>Depois da exclusão, o ScanLan ainda pode redescobrir dispositivos em um novo escaneamento. Os apelidos, categorias e marcações salvos no arquivo excluído deixam de estar disponíveis no aplicativo.</p>
+        <p>Ao escolher Exportar CSV ou Exportar JSON no Dashboard, você seleciona onde salvar uma cópia do inventário. Os arquivos exportados ficam no destino escolhido até que você os exclua ou que o serviço responsável por esse destino os remova. Exclua essas cópias separadamente, inclusive em pastas sincronizadas ou locais para onde você as tenha copiado. Apagar <code>devices.json</code> não exclui as exportações.</p>
+      </section>
+      <section>
+        <h2>Acesso a esta página</h2>
+        <p>Esta página pública é servida pela Vercel por HTTPS. O navegador envia ao provedor de hospedagem os dados técnicos necessários para entregar a página, como o endereço IP da conexão. A página não contém formulário, scripts de análise ou publicidade e não recebe dados do inventário do ScanLan.</p>
+      </section>
+      <section>
+        <h2>Contato de privacidade</h2>
+        <p>Para dúvidas sobre esta política ou solicitações relacionadas aos seus dados, escreva para <a href="mailto:ciro.souza.br@hotmail.com">ciro.souza.br@hotmail.com</a>. A mensagem e o endereço de e-mail do remetente são usados para receber, avaliar e responder à solicitação. Inclua apenas as informações necessárias para explicar o pedido.</p>
+      </section>
+    </article>
+  </main>
+  <footer><div class="wrap foot"><p>© 2026 cirosouzatec</p><a href="/">Voltar à página inicial</a></div></footer>
+</body>
+</html>

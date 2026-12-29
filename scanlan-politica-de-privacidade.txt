@@ -1,0 +1,43 @@
+Política de Privacidade do ScanLan
+
+Em vigor desde 29 de dezembro de 2026.
+
+Aplicativo e publicador
+
+Esta política descreve como o ScanLan para Windows, publicado por cirosouzatec, trata informações ao descobrir e monitorar dispositivos na rede local.
+
+Informações usadas pelo ScanLan
+
+O ScanLan pode acessar endereços IP, endereços MAC, nomes de host e fabricantes inferidos a partir do prefixo do MAC. A identificação do fabricante usa uma tabela incluída no aplicativo. Você pode cadastrar apelidos, atribuir categorias e marcar dispositivos como confiáveis.
+
+Essas informações servem para inventariar dispositivos, diagnosticar a conectividade, acompanhar a rede e exibir notificações do Windows sobre dispositivos desconhecidos. O painel também pode mostrar o nome da rede Wi-Fi (SSID), o IP local, o gateway, os servidores DNS e a velocidade do adaptador, quando disponíveis no Windows.
+
+Tráfego de rede e compartilhamento
+
+A descoberta pode consultar o resolvedor DNS configurado no Windows para identificar nomes de host. Os testes de conectividade enviam solicitações de ping aos destinos testados. Ao verificar o acesso à internet, o painel usa os endereços públicos 8.8.8.8 (Google) e 1.1.1.1 (Cloudflare). O teste de portas tenta conexões TCP com o endereço de destino. O Wake-on-LAN envia à rede local um pacote de difusão que contém o endereço MAC do dispositivo que você deseja acordar.
+
+O inventário, os apelidos, as categorias e as marcações de confiança não são enviados pelo ScanLan para um servidor de cirosouzatec na versão atual. O ScanLan não implementa telemetria própria nessa versão. Os resolvedores DNS, os destinos dos testes e a infraestrutura de rede podem receber informações necessárias a essas operações, como a consulta DNS ou o endereço IP de origem. O tratamento desse tráfego pelos operadores desses serviços depende das políticas deles.
+
+Armazenamento, retenção e proteção
+
+O cadastro de dispositivos conhecidos é gravado como um arquivo JSON na área de dados locais da sua conta do Windows. Ele pode conter o endereço MAC, o último endereço IP conhecido, o nome de host, o fabricante, o apelido, a categoria e a marcação de confiança. O aplicativo mantém o cadastro enquanto o arquivo existir e não aplica um prazo automático de exclusão.
+
+O acesso ao arquivo segue as permissões locais do Windows. O ScanLan grava o JSON sem criptografia própria. A proteção do arquivo também depende das configurações da sua conta e do seu dispositivo.
+
+Como consultar ou excluir os dados
+
+Para consultar o inventário, abra a seção Dispositivos no ScanLan. Para consultar o cadastro salvo, abra o arquivo devices.json em um editor de texto.
+
+Para apagar todo o cadastro, encerre o ScanLan, inclusive pelo ícone na área de notificação se ele continuar aberto. No Explorador de Arquivos, digite %LOCALAPPDATA% na barra de endereços. Abra a pasta ScanLan e exclua devices.json. Se você instalou o aplicativo pela Microsoft Store e o arquivo não estiver nessa pasta, abra %LOCALAPPDATA%\Packages, localize a pasta cujo nome começa com CiroSouza.ScanLan_ e procure por devices.json dentro de LocalCache. Se quiser remover também a cópia enviada à Lixeira, exclua-a de lá.
+
+Depois da exclusão, o ScanLan ainda pode redescobrir dispositivos em um novo escaneamento. Os apelidos, categorias e marcações salvos no arquivo excluído deixam de estar disponíveis no aplicativo.
+
+Ao escolher Exportar CSV ou Exportar JSON no Dashboard, você seleciona onde salvar uma cópia do inventário. Os arquivos exportados ficam no destino escolhido até que você os exclua ou que o serviço responsável por esse destino os remova. Exclua essas cópias separadamente, inclusive em pastas sincronizadas ou locais para onde você as tenha copiado. Apagar devices.json não exclui as exportações.
+
+Acesso a esta página
+
+Esta página pública é servida pela Vercel por HTTPS. O navegador envia ao provedor de hospedagem os dados técnicos necessários para entregar a página, como o endereço IP da conexão. A página não contém formulário, scripts de análise ou publicidade e não recebe dados do inventário do ScanLan.
+
+Contato de privacidade
+
+Para dúvidas sobre esta política ou solicitações relacionadas aos seus dados, escreva para ciro.souza.br@hotmail.com. A mensagem e o endereço de e-mail do remetente são usados para receber, avaliar e responder à solicitação. Inclua apenas as informações necessárias para explicar o pedido.
