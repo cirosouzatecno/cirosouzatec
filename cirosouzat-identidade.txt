@@ -2,9 +2,9 @@ CIROSOUZAT — IDENTIDADE VISUAL
 Posicionamento: estúdio de engenharia de software e soluções digitais sob medida.
 Assinatura: Software & Digital Solutions
 Slogan: Ideias que viram tecnologia.
-Paleta: azul noite #080E19 | azul superfície #101A2A | verde mint #58F1B4 | branco gelo #F4F8FC | cinza #A7B2C2.
+Paleta: azul noite #0A104C | azul superfície #141B45 | índigo #0E1983 | azul claro #A5AEFF | branco gelo #F4F8FC | cinza #A7B2C2.
 Tipografia: Segoe UI / Inter, com títulos fortes e corpo legível.
 Símbolo: C geométrico e dois nós digitais, representando conexão, código e evolução.
-Aplicação: fundo escuro, margem de respiro em torno do símbolo, verde para ações e destaques.
+Aplicação: fundo escuro, margem de respiro em torno do símbolo, azul claro para ações e destaques.
 Tom de voz: profissional, claro e direto; soluções guiadas pelos desafios do cliente.
 Áreas de atuação: desenvolvimento de software, agentes de IA, automação, campanhas do Google Ads, pesquisa de palavras-chave e marketing digital.
