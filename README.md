@@ -1,16 +1,17 @@
-# cirosouzat - Software & Digital Solutions
+# cirosouzat — Software & Digital Solutions
 
-Site institucional est�tico, responsivo, em portugu�s brasileiro.
+Site institucional estático, responsivo, em português brasileiro.
 
-## Servi�os
+## Serviços
 - Sistemas web, sites, ERP, CRM, e-commerce e SaaS.
 - Software desktop, aplicativos Android e iOS.
-- Integra��es, automa��es e agentes de intelig�ncia artificial.
-- Google Ads, campanhas de pesquisa e Shopping, marketing digital, pesquisa de palavras-chave e an�lise de convers�es.
+- Integrações, automações e agentes de inteligência artificial.
+- Google Ads, campanhas de pesquisa e Shopping, marketing digital, pesquisa de palavras-chave e análise de conversões.
 
 ## Executar
-Abra index.html no navegador. Para hospedagem est�tica, publique os arquivos da raiz (index.html, style.css, script.js e hero.png). N�o requer depend�ncias nem back-end.
+Abra `dist/index.html` no navegador. Para hospedagem estática, publique o conteúdo de `dist/`. Não requer dependências nem back-end.
 
-O formul�rio gera um briefing local para download ou c�pia: n�o transmite informa��es. As telas demonstrativas e os dados ilustrativos n�o s�o trabalhos reais nem resultados garantidos. Configure um canal comercial confirmado para encaminhar solicita��es.
+O formulário gera um briefing local para download ou cópia: não transmite informações. As telas demonstrativas e os dados ilustrativos não são trabalhos reais nem resultados garantidos. Configure um canal comercial confirmado para encaminhar solicitações.
 
-Identidade visual: consulte brand/identidade.txt e brand/logo.png.
+Identidade visual: consulte `cirosouzat-identidade.txt` e `cirosouzat-logo.png`.
+Uma versão HTML autônoma, com recursos integrados, está em `cirosouzat.html`.
